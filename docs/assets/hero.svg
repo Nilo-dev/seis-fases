@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-labelledby="t d">
+  <title id="t">Seis Fases</title>
+  <desc id="d">Seis Fases, quiz diário de games e filmes: notas, ordem e ano de lançamento. Seis fases, seis mil pontos.</desc>
+  <defs>
+    <style>text{font-family:'Helvetica Neue', Arial, 'Liberation Sans', sans-serif}
+      .b{font-weight:900;text-transform:uppercase}
+      .pop{animation:pop 3.2s ease-in-out infinite}
+      @keyframes pop{0%,100%{opacity:1}50%{opacity:.78}}
+      @media (prefers-reduced-motion:reduce){.pop{animation:none}}
+    </style>
+    <radialGradient id="g" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#262b66"/><stop offset="1" stop-color="#0d0f1f" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d2270"/><stop offset="1" stop-color="#161934"/></linearGradient>
+    <linearGradient id="go" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a2f2a"/><stop offset="1" stop-color="#161934"/></linearGradient>
+  </defs>
+  <rect width="880" height="340" rx="18" fill="#0d0f1f"/>
+  <rect width="880" height="340" rx="18" fill="url(#g)"/>
+  <rect x=".75" y=".75" width="878.5" height="338.5" rx="17.5" fill="none" stroke="#2f3568" stroke-width="1.5"/>
+  <text x="40" y="52" class="b" font-size="22" fill="#f3f0e4" letter-spacing="1">SEIS <tspan fill="#ffc53d">FASES</tspan></text>
+  <text x="840" y="50" font-size="12" fill="#a3a8d2" text-anchor="end" letter-spacing="1.5">● NO AR · seisfases.com.br</text>
+  <text x="38" y="124" class="b" font-size="66" fill="#f3f0e4">SEIS FASES.</text>
+  <text x="38" y="186" class="b" font-size="66" fill="#ffc53d">SEIS MIL</text>
+  <text x="38" y="248" class="b" font-size="66" fill="#ffc53d">PONTOS.</text>
+  <text x="40" y="282" font-size="16" fill="#f3f0e4">Adivinhe notas, ordene lançamentos e chute o ano.</text>
+  <rect x="40" y="296" width="77" height="26" rx="13" fill="#0d0f1f" fill-opacity=".6" stroke="#2f3568"/><text x="53" y="313.5" font-size="12.5" fill="#a3a8d2">6 fases</text>
+  <rect x="127" y="296" width="100" height="26" rx="13" fill="#0d0f1f" fill-opacity=".6" stroke="#2f3568"/><text x="140" y="313.5" font-size="12.5" fill="#a3a8d2">~3 minutos</text>
+  <rect x="237" y="296" width="174" height="26" rx="13" fill="#0d0f1f" fill-opacity=".6" stroke="#2f3568"/><text x="250" y="313.5" font-size="12.5" fill="#a3a8d2">grátis, sem cadastro</text>
+  <text x="590" y="112" font-size="11.5" fill="#a3a8d2" letter-spacing="2.5" font-weight="700">6 FASES</text>
+  <rect x="590" y="122" width="36" height="9" rx="2.5" fill="#38d996"/>
+  <rect x="633" y="122" width="36" height="9" rx="2.5" fill="#38d996"/>
+  <rect x="676" y="122" width="36" height="9" rx="2.5" fill="#ffc53d"/>
+  <rect x="719" y="122" width="36" height="9" rx="2.5" fill="#ff5a6e"/>
+  <rect x="762" y="122" width="36" height="9" rx="2.5" fill="#38d996"/>
+  <rect x="805" y="122" width="36" height="9" rx="2.5" fill="#ffc53d"/>
+  <text x="590" y="168" class="b" font-size="24" fill="#ffc53d">ATÉ 6.000 PONTOS</text>
+  <rect x="590" y="190" width="124" height="112" rx="12" fill="url(#gp)" stroke="#5b49b8" stroke-width="1.5"/>
+  <text x="604" y="226" class="b" font-size="22" fill="#f3f0e4">Games</text>
+  <text x="604" y="248" font-size="11" fill="#a3a8d2">nota · ordem · ano</text>
+  <g class="pop"><rect x="604" y="262" width="96" height="26" rx="6" fill="#ffc53d"/><text x="652" y="280" class="b" font-size="12" fill="#0d0f1f" text-anchor="middle" letter-spacing="1.5">JOGAR</text></g>
+  <rect x="724" y="190" width="124" height="112" rx="12" fill="url(#go)" stroke="#a8553f" stroke-width="1.5"/>
+  <text x="738" y="226" class="b" font-size="22" fill="#f3f0e4">Filmes</text>
+  <text x="738" y="248" font-size="11" fill="#a3a8d2">nota · ordem · ano</text>
+  <g class="pop"><rect x="738" y="262" width="96" height="26" rx="6" fill="#ffc53d"/><text x="786" y="280" class="b" font-size="12" fill="#0d0f1f" text-anchor="middle" letter-spacing="1.5">JOGAR</text></g>
+</svg>
