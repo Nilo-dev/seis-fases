@@ -36,7 +36,7 @@ Uma partida do desafio do dia, em quatro momentos.
 
 | Mais ou menos | Ordenar | Chute de ano | Resultado |
 |---|---|---|---|
-| <img src="docs/media/mais-ou-menos.gif" alt="Escolher qual título tem a nota maior e ver o resultado" width="200"> | <img src="docs/media/ordenar.gif" alt="Arrastar os títulos até a ordem de lançamento" width="200"> | <img src="docs/media/chute-de-ano.gif" alt="Ajustar o ano no controle e confirmar o chute" width="200"> | <img src="docs/media/resultado.gif" alt="Tela de resultado com pontuação final e confete" width="200"> |
+| <img src="docs/media/mais-ou-menos.gif" alt="Escolher qual título tem a nota maior e ver o resultado" width="150"> | <img src="docs/media/ordenar.gif" alt="Arrastar os títulos até a ordem de lançamento" width="150"> | <img src="docs/media/chute-de-ano.gif" alt="Ajustar o ano no controle e confirmar o chute" width="150"> | <img src="docs/media/resultado.gif" alt="Tela de resultado com pontuação final e confete" width="150"> |
 
 ## Capturas
 

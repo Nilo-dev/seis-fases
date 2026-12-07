@@ -36,7 +36,7 @@ One run of the daily challenge, in four moments.
 
 | Higher or lower | Sort | Guess the year | Result |
 |---|---|---|---|
-| <img src="docs/media/mais-ou-menos.gif" alt="Picking which title has the higher rating and seeing the result" width="200"> | <img src="docs/media/ordenar.gif" alt="Dragging titles into release order" width="200"> | <img src="docs/media/chute-de-ano.gif" alt="Adjusting the year on the control and confirming the guess" width="200"> | <img src="docs/media/resultado.gif" alt="Result screen with final score and confetti" width="200"> |
+| <img src="docs/media/mais-ou-menos.gif" alt="Picking which title has the higher rating and seeing the result" width="150"> | <img src="docs/media/ordenar.gif" alt="Dragging titles into release order" width="150"> | <img src="docs/media/chute-de-ano.gif" alt="Adjusting the year on the control and confirming the guess" width="150"> | <img src="docs/media/resultado.gif" alt="Result screen with final score and confetti" width="150"> |
 
 ## Screenshots
 
