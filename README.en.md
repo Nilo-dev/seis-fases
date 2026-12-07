@@ -30,6 +30,14 @@ There are three kinds of round, twice each:
 - **Free play:** random rounds, as many matches as you want.
 - **Ranking and challenges between friends:** a ranking per theme, a visual card to share your result and links to challenge whoever you like.
 
+## In action
+
+One run of the daily challenge, in four moments.
+
+| Higher or lower | Sort | Guess the year | Result |
+|---|---|---|---|
+| <img src="docs/media/mais-ou-menos.gif" alt="Picking which title has the higher rating and seeing the result" width="200"> | <img src="docs/media/ordenar.gif" alt="Dragging titles into release order" width="200"> | <img src="docs/media/chute-de-ano.gif" alt="Adjusting the year on the control and confirming the guess" width="200"> | <img src="docs/media/resultado.gif" alt="Result screen with final score and confetti" width="200"> |
+
 ## Screenshots
 
 *(The screenshots show the Portuguese version; the game also runs in English.)*
