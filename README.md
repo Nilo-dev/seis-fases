@@ -34,9 +34,13 @@ São três tipos de fase, duas vezes cada:
 
 ![Página inicial no computador: título, resumo e escolha de tema](docs/screenshots/01-home-desktop.jpg)
 
-| Como funciona | No celular |
+| Mais ou menos | Ordenar |
 |---|---|
-| ![Os três tipos de fase e a contagem para o próximo desafio](docs/screenshots/02-como-funciona.jpg) | <img src="docs/screenshots/03-home-mobile.jpg" alt="Página inicial no celular" width="260"> |
+| ![Fase 1: qual dos dois jogos tem a nota maior entre os críticos](docs/screenshots/02-fase-mais-ou-menos.jpg) | ![Fase 2: ordenar quatro jogos do mais antigo ao mais novo](docs/screenshots/03-fase-ordenar.jpg) |
+
+| Chute de ano | No celular |
+|---|---|
+| ![Fase 3: chutar o ano de lançamento com o controle de ano](docs/screenshots/04-fase-chute-de-ano.jpg) | <img src="docs/screenshots/05-home-mobile.jpg" alt="Página inicial no celular" width="260"> |
 
 ## Tecnologia
 
@@ -62,7 +66,10 @@ Programo com IA todos os dias (Claude Code). Eu defino o que o jogo é, as regra
 
 ## Próximos passos
 
-Sem datas, só a direção: a estrutura já comporta novos temas além de Games e Filmes, então mais temas e mais conteúdo no catálogo são o caminho natural.
+Sem datas, só a direção:
+
+- Novos temas além de Games e Filmes.
+- Melhorar a experiência em dispositivos móveis.
 
 ## Status e código
 

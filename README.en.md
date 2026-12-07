@@ -36,9 +36,13 @@ There are three kinds of round, twice each:
 
 ![Home page on desktop: title, summary and theme choice](docs/screenshots/01-home-desktop.jpg)
 
-| How it works | On mobile |
+| Higher or lower | Sort |
 |---|---|
-| ![The three kinds of round and the countdown to the next challenge](docs/screenshots/02-como-funciona.jpg) | <img src="docs/screenshots/03-home-mobile.jpg" alt="Home page on mobile" width="260"> |
+| ![Round 1: which of the two games has the higher critic score](docs/screenshots/02-fase-mais-ou-menos.jpg) | ![Round 2: sort four games from oldest to newest](docs/screenshots/03-fase-ordenar.jpg) |
+
+| Guess the year | On mobile |
+|---|---|
+| ![Round 3: guess the release year with the year control](docs/screenshots/04-fase-chute-de-ano.jpg) | <img src="docs/screenshots/05-home-mobile.jpg" alt="Home page on mobile" width="260"> |
 
 ## Tech
 
@@ -64,7 +68,10 @@ I code with AI every day (Claude Code). I define what the game is, its rules and
 
 ## Next steps
 
-No dates, only direction: the structure already supports new themes beyond Games and Movies, so more themes and more catalog content are the natural path.
+No dates, only direction:
+
+- New themes beyond Games and Movies.
+- A better experience on mobile devices.
 
 ## Status and code
 
